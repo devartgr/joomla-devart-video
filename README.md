@@ -10,19 +10,23 @@ and presenting YouTube and local videos.
 
 ## Package
 
-Version `1.2.2` contains:
+Version `1.2.3` contains:
 
 - `com_devartvideo`
 - `mod_devartvideo`
 - `plg_task_devartvideo`
 - `plg_content_devartvideocomments` (thin DevArt Comments host)
+- `plg_content_devartvideorating` (thin DevArt Rating host)
 
 The component provides the administrator dashboard, videos, categories, tags,
 sources, advertising, sync history, tools, settings, and embed management, plus
 the frontend video views and players. The site module displays curated video
 lists or a player. The task plugin runs scheduled source synchronization. The
-content plugin optionally mounts the DevArt Comments panel on video detail when
-`com_devartcomments` is installed and Comments Settings `enable_video` is On.
+Comments content plugin optionally mounts the DevArt Comments panel on video
+detail when `com_devartcomments` is installed and Comments Settings
+`enable_video` is On. The Rating content plugin optionally mounts DevArt Rating
+stars when `com_devartrating` is installed and Rating Settings `enable_video`
+is On.
 
 ## Development
 
