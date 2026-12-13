@@ -6,12 +6,12 @@
         <element>pkg_devartvideo</element>
         <type>package</type>
         <client>site</client>
-        <version>1.2.2</version>
+        <version>1.2.3</version>
         <infourl title="DevArt Video">https://github.com/devartgr/joomla-devart-video</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-video/releases/download/v1.2.2/pkg_devartvideo_v1.2.2.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-video/releases/download/v1.2.3/pkg_devartvideo_v1.2.3.zip</downloadurl>
         </downloads>
-        <sha256>86638f3f3fb7b2aa7918b48c212bb489b78b1aa930fdf712021346ad04d6d07a</sha256>
+        <sha256>f3ffe6584badd0a3718c58d9845f0f879f30bfd2fe8fb949f4da5f2a86a125c5</sha256>
         <tags>
             <tag>stable</tag>
         </tags>
