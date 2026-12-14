@@ -3,6 +3,23 @@
     <changelog>
         <element>pkg_devartvideo</element>
         <type>package</type>
+        <version>1.2.4</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository and Joomla update server URLs use devart-video (formerly joomla-devart-video)</item>
+            <item>Administrator dashboard external hub cards for GitHub, Joomla Extension Directory, and live demo, plus support note</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartvideo package only</item>
+            <item>Recommended update for licensing, update feeds, and administrator dashboard quick links</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartvideo</element>
+        <type>package</type>
         <version>1.2.3</version>
 
         <fix>

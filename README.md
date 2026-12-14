@@ -10,13 +10,21 @@ and presenting YouTube and local videos.
 
 ## Package
 
-Version `1.2.3` contains:
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
+
+Version `1.2.4` contains:
 
 - `com_devartvideo`
 - `mod_devartvideo`
 - `plg_task_devartvideo`
 - `plg_content_devartvideocomments` (thin DevArt Comments host)
 - `plg_content_devartvideorating` (thin DevArt Rating host)
+
+## Download
+
+- Package: [`pkg_devartvideo_v1.2.4.zip`](https://github.com/devartgr/devart-video/releases/download/v1.2.4/pkg_devartvideo_v1.2.4.zip)
+- SHA-256: `20a32e6066bedaec2a50fdcfb616b58d721c1af3a3da98d8b881aa1a23ab59f3`
+- Release: https://github.com/devartgr/devart-video/releases/tag/v1.2.4
 
 The component provides the administrator dashboard, videos, categories, tags,
 sources, advertising, sync history, tools, settings, and embed management, plus
@@ -48,3 +56,6 @@ declared by that manifest, and writes an outer package plus its SHA-256 file.
 Repository validation and package generation do not constitute Joomla runtime
 verification. Complete `qa/checklist.md` in a real Joomla installation before
 recording the baseline as verified.
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.
