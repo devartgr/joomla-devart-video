@@ -3,6 +3,24 @@
     <changelog>
         <element>pkg_devartvideo</element>
         <type>package</type>
+        <version>1.2.5</version>
+        <fix>
+            <item>Public listing and detail no longer HTTP 500 on array query params (start[], limit[], limitstart[], search[], id[])</item>
+            <item>RequestScalarHelper coerces non-scalar request values before ListModel pagination and typed model calls</item>
+            <item>ListModel list[limit|fullordering|direction] and filter_order_Dir arrays no longer 500 or poison the visitor session</item>
+            <item>Database queries use createQuery() instead of getQuery(true)</item>
+            <item>Schema updates include 1.1.7 marker so package schema matches long-running installs</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartvideo package only</item>
+            <item>Recommended update for public array-parameter hardening</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartvideo</element>
+        <type>package</type>
         <version>1.2.4</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
