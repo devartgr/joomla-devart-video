@@ -12,7 +12,7 @@ and presenting YouTube and local videos.
 
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 
-Version `1.2.4` contains:
+Version `1.2.5` contains:
 
 - `com_devartvideo`
 - `mod_devartvideo`
@@ -22,9 +22,9 @@ Version `1.2.4` contains:
 
 ## Download
 
-- Package: [`pkg_devartvideo_v1.2.4.zip`](https://github.com/devartgr/devart-video/releases/download/v1.2.4/pkg_devartvideo_v1.2.4.zip)
-- SHA-256: `20a32e6066bedaec2a50fdcfb616b58d721c1af3a3da98d8b881aa1a23ab59f3`
-- Release: https://github.com/devartgr/devart-video/releases/tag/v1.2.4
+- Package: [`pkg_devartvideo_v1.2.5.zip`](https://github.com/devartgr/devart-video/releases/download/v1.2.5/pkg_devartvideo_v1.2.5.zip)
+- SHA-256: `e6d800df73e27099958fabce97149c1219e719c945b1beeed1c64e88cdc07e31`
+- Release: https://github.com/devartgr/devart-video/releases/tag/v1.2.5
 
 The component provides the administrator dashboard, videos, categories, tags,
 sources, advertising, sync history, tools, settings, and embed management, plus
