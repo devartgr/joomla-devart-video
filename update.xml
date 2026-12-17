@@ -6,12 +6,12 @@
         <element>pkg_devartvideo</element>
         <type>package</type>
         <client>site</client>
-        <version>1.2.4</version>
+        <version>1.2.5</version>
         <infourl title="DevArt Video">https://github.com/devartgr/devart-video</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-video/releases/download/v1.2.4/pkg_devartvideo_v1.2.4.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-video/releases/download/v1.2.5/pkg_devartvideo_v1.2.5.zip</downloadurl>
         </downloads>
-        <sha256>20a32e6066bedaec2a50fdcfb616b58d721c1af3a3da98d8b881aa1a23ab59f3</sha256>
+        <sha256>e6d800df73e27099958fabce97149c1219e719c945b1beeed1c64e88cdc07e31</sha256>
         <tags>
             <tag>stable</tag>
         </tags>
